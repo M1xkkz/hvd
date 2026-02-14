@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 For My Love 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Bubble Container (Always Active) -->
+    <div id="bubble-container"></div>
+
+    <!-- Section 1: Password Entry -->
+    <section id="password-section" class="section active">
+        <div class="container">
+            <div class="password-card">
+                <h1 class="title">💝 Valentine with bibi 💝</h1>
+                <p class="subtitle">กดรหัสลับของเราเพื่อเปิดเซอร์ไพรส์</p>
+
+                <!-- PIN Display -->
+                <div class="pin-display" id="pin-display">
+                    <div class="pin-dots"></div>
+                </div>
+
+                <!-- PIN Pad -->
+                <div class="pin-pad">
+                    <button class="pin-btn" data-number="1">1</button>
+                    <button class="pin-btn" data-number="2">2</button>
+                    <button class="pin-btn" data-number="3">3</button>
+                    <button class="pin-btn" data-number="4">4</button>
+                    <button class="pin-btn" data-number="5">5</button>
+                    <button class="pin-btn" data-number="6">6</button>
+                    <button class="pin-btn" data-number="7">7</button>
+                    <button class="pin-btn" data-number="8">8</button>
+                    <button class="pin-btn" data-number="9">9</button>
+                    <button class="pin-btn pin-delete" data-action="delete">⌫</button>
+                    <button class="pin-btn" data-number="0">0</button>
+                    <button class="pin-btn pin-submit" data-action="submit">✓</button>
+                </div>
+
+                <p id="password-error" class="error-message"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Matching Game -->
+    <section id="matching-game-section" class="section">
+        <div class="container">
+            <h1 class="title">🎮 เกมจับคู่ความทรงจำ 🎮</h1>
+            <p class="subtitle">จับคู่ภาพให้ถูกต้องเพื่อไปต่อ</p>
+            <div id="matching-grid" class="matching-grid"></div>
+            <div id="matching-complete" class="game-complete hidden">
+                <p class="complete-message">🎉 เก่งมาก! เจอคู่ครบทุกคู่แล้ว 💕</p>
+                <button id="matching-next-btn" class="btn btn-primary">ไปต่อ ➡️</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Jigsaw Puzzle -->
+    <section id="jigsaw-section" class="section">
+        <div class="container">
+            <h1 class="title">🧩 จิ๊กซอว์ความทรงจำ 🧩</h1>
+            <p class="subtitle">ลากชิ้นส่วนเพื่อเรียงภาพให้สมบูรณ์</p>
+            <div id="jigsaw-grid" class="jigsaw-grid"></div>
+            <div id="jigsaw-complete" class="game-complete hidden">
+                <p class="complete-message">🎊 สุดยอด! เรียงภาพสำเร็จแล้ว 💖</p>
+                <button id="jigsaw-next-btn" class="btn btn-primary">ไปต่อ ➡️</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Time Counter -->
+    <section id="time-counter-section" class="section">
+        <div class="container">
+            <h1 class="title dancing-font">เวลาที่เราอยู่ด้วยกัน</h1>
+            <p class="subtitle">นับตั้งแต่วันที่เราเริ่มต้น...</p>
+            <div class="time-display">
+                <div class="time-unit">
+                    <div class="time-value" id="days">0</div>
+                    <div class="time-label">วัน</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="hours">0</div>
+                    <div class="time-label">ชั่วโมง</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">0</div>
+                    <div class="time-label">นาที</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">0</div>
+                    <div class="time-label">วินาที</div>
+                </div>
+            </div>
+            <button id="gallery-btn" class="btn btn-primary">View Gallery 💕</button>
+        </div>
+    </section>
+
+    <!-- Section 5: Gallery -->
+    <section id="gallery-section" class="section">
+        <div class="container">
+            <h1 class="title">📸 ความทรงจำของเรา 📸</h1>
+            <p class="subtitle">ปัดซ้าย-ขวาเพื่อดูรูป</p>
+            <div class="gallery-container">
+                <div id="gallery-stack" class="gallery-stack"></div>
+                <div class="gallery-controls">
+                    <button id="gallery-prev" class="gallery-btn">⬅️</button>
+                    <button id="gallery-next" class="gallery-btn">➡️</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Letter -->
+    <section id="letter-section" class="section">
+        <div class="container">
+            <h1 class="title dancing-font">Dear My love</h1>
+            <div class="letter-container">
+                <div id="letter-envelope" class="letter-envelope">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body">
+                            <p class="envelope-text">Open! 💌</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="letter-content" class="letter-content hidden">
+                    <div class="letter-paper">
+                        <h2 class="dancing-font">ถึงหม่ามิ้ที่ร้ากกก 💕</h2>
+                        <p>เค้ามีความสุขมากกกก ที่ได้เจอได้ใช้ชีวิตกับหม่ามิ้ถึงทุกวันนี้</p>
+                        <p>ผ่านทั้งเรื่องดีเรื่องร้ายกันมาเยอะแต่ก็ยังไม่ไปไหน</p>
+                        <p>ขอบคุณที่รักเค้ามากๆ จนถึงตอนนี้น้าาา</p>
+                        <p>เค้าจะทำให้รักเราดีขึ้นขึ้นทุกๆวันเยย</p>
+                        <p class="signature dancing-font">รักหม่ามิ้ที่สุดดดดด ❤️</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
